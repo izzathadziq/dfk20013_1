@@ -1,19 +1,32 @@
 
+
 <!DOCTYPE html>
 <html lang="ms">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LA1A - Web Design Technology</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LA3A - JavaScript Tools</title>
+<style>
+body{font-family:Arial;margin:40px;background:#f4f4f4}
+input,button{padding:10px;margin:5px}
+button{background:#123b75;color:white;border:0}
+</style>
 </head>
 <body>
-
-    <h1>LA1A - How a Web Page Works</h1>
-
-    <h2>Nama: Muhammad Izzat Hadziq</h2>
-    <h2>Kelas: DIT2D</h2>
-
-    <p>Ini ialah hasil kerja makmal LA1A saya.</p>
-
+<h1>LA3A - Student Tools</h1>
+<p>Muhammad Izzat Hadziq | DIT2D</p>
+<h2>Discount Calculator</h2>
+<input type="number" id="price" placeholder="Enter price RM">
+<button onclick="calculate()">Calculate</button>
+<h3 id="result"></h3>
+<script>
+function calculate(){
+let price=Number(document.getElementById("price").value);
+if(price<=0){document.getElementById("result").innerHTML="Please enter a valid price.";return;}
+let discount=price*0.10;
+let total=price-discount;
+document.getElementById("result").innerHTML="Discount: RM "+discount.toFixed(2)+"<br>Final Price: RM "+total.toFixed(2);
+}
+</script>
 </body>
 </html>
